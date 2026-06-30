@@ -1,0 +1,98 @@
+[
+  {
+    "date": "2026-06-24",
+    "steps": 9235,
+    "workout_type": "Yoga",
+    "duration": 46,
+    "calories": 327,
+    "mood": "\ud83d\ude10 Neutral"
+  },
+  {
+    "date": "2026-06-25",
+    "steps": 10604,
+    "workout_type": "Yoga",
+    "duration": 57,
+    "calories": 581,
+    "mood": "\ud83d\ude0c Calm"
+  },
+  {
+    "date": "2026-06-26",
+    "steps": 7927,
+    "workout_type": "Walking",
+    "duration": 54,
+    "calories": 267,
+    "mood": "\ud83d\ude24 Intense"
+  },
+  {
+    "date": "2026-06-27",
+    "steps": 11229,
+    "workout_type": "Walking",
+    "duration": 25,
+    "calories": 250,
+    "mood": "\ud83d\ude0a Happy"
+  },
+  {
+    "date": "2026-06-28",
+    "steps": 7196,
+    "workout_type": "Running",
+    "duration": 53,
+    "calories": 391,
+    "mood": "\ud83d\ude24 Intense"
+  },
+  {
+    "date": "2026-06-29",
+    "steps": 6962,
+    "workout_type": "Yoga",
+    "duration": 38,
+    "calories": 575,
+    "mood": "\ud83d\ude10 Neutral"
+  },
+  {
+    "date": "2026-06-30",
+    "steps": 9492,
+    "workout_type": "Cardio",
+    "duration": 55,
+    "calories": 334,
+    "mood": "\ud83d\ude0a Happy"
+  },
+  {
+    "date": "2026-06-30",
+    "steps": 10000,
+    "workout_type": "Cardio",
+    "duration": 36,
+    "calories": 304,
+    "mood": "\ud83d\ude0a Happy"
+  },
+  {
+    "date": "2026-06-30",
+    "steps": 7000,
+    "workout_type": "Running",
+    "duration": 30,
+    "calories": 300,
+    "mood": "\ud83d\ude0a Happy"
+  },
+  {
+    "date": "2026-06-30",
+    "steps": 6000,
+    "workout_type": "Running",
+    "duration": 30,
+    "calories": 300,
+    "mood": "\ud83d\ude0a Happy"
+  },
+  {
+    "date": "2026-06-30",
+    "steps": 10000,
+    "workout_type": "Running",
+    "duration": 30,
+    "calories": 300,
+    "mood": "\ud83d\ude24 Intense"
+  },
+  {
+    "date": "2026-06-30",
+    "steps": 10000,
+    "workout_type": "Strength",
+    "duration": 47,
+    "calories": 300,
+    "mood": "\ud83d\ude24 Intense"
+  }
+]
